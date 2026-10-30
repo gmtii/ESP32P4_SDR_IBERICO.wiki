@@ -6,7 +6,10 @@ Los conectores son tamaño MX 1.25.
 ***
 
 
-En la placa tenemos:
+En la placa tenemos los siguientes conectores. **El SDR debe ir al USB HIGH.**
+
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/41d20ac4-8908-46a4-b16f-0f9ef9fca9db" />
+
 
 <img width="1080" height="1954" alt="image" src="https://github.com/user-attachments/assets/a3bc81db-acab-4b55-b939-f791321b428a" />
 
