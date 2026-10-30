@@ -9,6 +9,8 @@ Cualquier encoder mecánico de cuadratura (tipo **EC11**), ya sea:
 - **Módulo con placa** (tipo **KY-040**), con pines `GND`, `+` (VCC), `CLK`, `DT` y `SW`.
 - **Encoder suelto** de 3 patas: `A`, `C` (común) y `B`, más 2 patas del pulsador si lo tiene.
 
+<img width="470" height="425" alt="image" src="https://github.com/user-attachments/assets/93db265c-4782-4306-afb8-312ff2eef810" />
+
 > El pulsador (`SW`) **no se usa**: puedes dejarlo sin conectar.
 
 ## Conexiones
