@@ -43,7 +43,11 @@ C6 ready (1000ms)
 **Current: 2.11.6**
 Already up to date. Nothing to do.`
 
-Tras la actualización tendremos firmware wifi 2.11.6 y ahora hay que cargar un firmware FULL desde 0x0.
+
+***
+
+
+Tras la actualización tendremos **firmware wifi 2.11.6** y ahora hay que cargar un firmware FULL desde 0x0.
 
 
 [c6_updater.zip](https://github.com/user-attachments/files/33873358/c6_updater.zip)
