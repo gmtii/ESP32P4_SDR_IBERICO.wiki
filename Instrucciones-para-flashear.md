@@ -15,8 +15,8 @@ Dentro de cada carpeta hay dos ficheros:
 
 | Fichero | Dirección | Para qué |
 |---|---|---|
-| `full.bin` | `0x0` | **Instalación nueva**: arranque, particiones y aplicación |
-| `app.bin` | `0x10000` | **Actualizar**: solo la aplicación, conserva los ajustes |
+| `esp32p4_bin_full.bin` | `0x0` | **Instalación nueva**: arranque, particiones y aplicación |
+| `esp32p4_bin_app.bin` | `0x10000` | **Actualizar**: solo la aplicación, conserva los ajustes |
 
 > Usa siempre los ficheros de **tu** placa. Si grabas los de otra, la pantalla saldrá mal o no arrancará.
 
