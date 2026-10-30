@@ -88,9 +88,6 @@ Los barcos de internet aparecen marcados con `*`. Una zona nueva tarda unos minu
 ### ADS-B (aviones)
 Recibe en 1090 MHz. Muestra lista y mapa con los aviones coloreados por altitud. Por radio necesita una RTL-SDR, y el audio queda desactivado.
 
-### TETRA
-Sintoniza una portadora TETRA. Muestra datos de la celda, llamadas y mensajes SDS.
-
 ### SCAN
 Barre un rango completo y dibuja su espectro. Toca una señal para escucharla. Necesita una RTL-SDR y el audio queda desactivado.
 
