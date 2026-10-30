@@ -22,6 +22,8 @@ El puerto puede llamarse `/dev/ttyACM0`. Para salir, pulsa `Ctrl-A` y luego `Ctr
 
 **Windows:** en PuTTY, elige *Serial* y 115200, y en *Session > Logging* marca *All session output* e indica un archivo.
 
+Tambien podemos usar la captura de la salida serial que sale en el flasheador web.
+
 ## 2. Capturar el log de arranque
 
 1. Abre el terminal con la captura a archivo activada.
