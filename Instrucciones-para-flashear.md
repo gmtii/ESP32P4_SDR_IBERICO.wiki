@@ -36,7 +36,7 @@ Dentro de cada carpeta hay dos ficheros:
    ⚠️ Se pierden los ajustes, las memorias, la red y la clave de aisstream.io (`aiskey`).
 2. En la tabla de ficheros deja **una sola fila**:
    - **Flash Address:** `0x0`
-   - **File:** `full.bin` de tu placa
+   - **File:** `esp32p4_bin_full.bin` de tu placa
 3. Pulsa **Program** y espera al 100 %.
 
 ## 2b. Actualizar (`esp32p4_bin_app.bin`)
@@ -44,7 +44,7 @@ Dentro de cada carpeta hay dos ficheros:
 1. **No** pulses Erase Flash.
 2. En la tabla de ficheros deja **una sola fila**:
    - **Flash Address:** `0x10000`
-   - **File:** `app.bin` de tu placa
+   - **File:** `esp32p4_bin_app.bin` de tu placa
 3. Pulsa **Program** y espera al 100 %.
 
 ## 3. Arrancar
