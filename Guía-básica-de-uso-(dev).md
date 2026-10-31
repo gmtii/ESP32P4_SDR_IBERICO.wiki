@@ -35,7 +35,12 @@ La radio se elige en **Menú → SYSTEM → I/Q SOURCE**. Al cambiarla, el recep
 | **STEP** | Paso de sintonía |
 | **VOL** | Volumen. Mantén pulsado para silenciar al instante |
 | **RF GAIN** | Ganancia de la radio (0 a 49) |
-| **DIG** | Modos digitales (FT8, DMR, AIS, ADS-B, TETRA, SCAN) |
+| **DIG** | Modos digitales (FT8, DMR, AIS, ADS-B, SCAN) |
+| **ANT** | Conmutadores de antena externos (solo JC1060) |
+
+### Conmutadores de antena (ANT)
+
+Toca **ANT** y activa o desactiva **SWITCH 1** (GPIO 1) y **SWITCH 2** (GPIO 2) por separado. El botón muestra cuál está activo: `--`, `1`, `2` o `1+2`. El estado se guarda y se recupera al arrancar. Mientras transmites no se puede cambiar.
 
 ## Primeros pasos
 
