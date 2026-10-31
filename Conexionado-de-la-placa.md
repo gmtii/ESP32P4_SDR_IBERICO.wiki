@@ -17,7 +17,7 @@ En la placa tenemos los siguientes conectores. **El SDR debe ir al USB HIGH.**
 
 3: SPEAKER - Salida diferencial de un PA para un altavoz 4/8 Ohm hasta 3W.
 
-18: GPIO - Ahora en uso 46,46 para encoder:
+18: GPIO - Ahora en uso 46,47 para encoder ( más detalles en https://github.com/gmtii/ESP32P4_SDR_IBERICO/wiki/Conexi%C3%B3n-encoder ):
 
 <img width="1008" height="732" alt="image" src="https://github.com/user-attachments/assets/c97d1eee-430c-4d63-a494-ab915b57412b" />
 
