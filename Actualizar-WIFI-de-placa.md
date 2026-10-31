@@ -1,11 +1,11 @@
 ⚠️ En este proceso, se pierden los ajustes, las memorias, la red y la clave de aisstream.io (aiskey) si la tuvieramos registrada en el SDR.
 
-La placa de fábrica viene con un firmware antiguo. Tendremos microcortes en el WIFI sobre todo muy notables cuando hagamos TX conectando el SDR por WIFI (HL2 o PlutoSDR ethernet). Para solucionar esto, hay que flashear los bin del fichero adjunto para actualizar el ESP32 C6 con los ficheros del ZIP adjunto, según las siguientes direcciones:
+La placa de fábrica viene con un firmware antiguo. Tendremos microcortes en el WIFI sobre todo muy notables cuando hagamos TX conectando el SDR por WIFI (HL2 o PlutoSDR ethernet). Para solucionar esto, hay que flashear los bin del fichero adjunto usando la misma web que figura en la página de flasheo de firmware (https://espressif.github.io/esptool-js/), pero según las siguientes direcciones:
 
 * 0x2000 bootloader.bin
 * 0x8000 partitions.bin
 * 0x10000 firmware.bin
-* 0x310000 littlefs.bin
+* 0x310000 littlefs.bin <--- ⚠️⚠️⚠️ atención a esta dirección.
 
 En el log de la consola debe salir algo como:
 
