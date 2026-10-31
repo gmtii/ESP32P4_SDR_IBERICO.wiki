@@ -1,13 +1,13 @@
 * Actualizar WIFI de placa.
 
-# EN EL PROCESO PERDEREMOS LA CONFIGURACIÓN DE MEMORIAS, MODOS, ETC. AL FINAL DE ESTA PÁGINA ESTÁ EL ZIP CON LOS FICHEROS NECESARIOS.
+⚠️ En este proceso, se pierden los ajustes, las memorias, la red y la clave de aisstream.io (aiskey) si la tuvieramos registrada en el SDR.
 
 Hay que flashear los bin del fichero adjunto según esto:
 
-`* 0x2000 bootloader.bin
+* 0x2000 bootloader.bin
 * 0x8000 partitions.bin
 * 0x10000 firmware.bin
-* 0x310000 littlefs.bin`
+* 0x310000 littlefs.bin
 
 En el log de la consola debe salir algo como:
 
@@ -15,7 +15,7 @@ En el log de la consola debe salir algo como:
 ***
 
 
-`=== ESP32-C6 Firmware Updater ===
+=== ESP32-C6 Firmware Updater ===
 Target: 2.11.6
 Resetting C6...
 C6 ready (1000ms)
@@ -42,7 +42,7 @@ Target: 2.11.6
 Resetting C6...
 C6 ready (1000ms)
 **Current: 2.11.6**
-Already up to date. Nothing to do.`
+Already up to date. Nothing to do.
 
 
 ***
