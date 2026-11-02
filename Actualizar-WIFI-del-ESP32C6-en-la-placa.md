@@ -1,4 +1,4 @@
-⚠️ En este proceso, se pierden los ajustes, las memorias, la red y la clave de aisstream.io (aiskey) si la tuvieramos registrada en el SDR.
+⚠️ En este proceso, se pierden los ajustes, las memorias, la red y la clave de aisstream.io (aiskey) si la tuvieramos registrada en el SDR. Si quieres conservar la configuración mira el siguiente [enlace](https://github.com/gmtii/ESP32P4_SDR_IBERICO/wiki/Copia-de-seguridad-de-la-configuraci%C3%B3n).
 
 La placa de fábrica viene con un firmware antiguo. Tendremos microcortes en el WIFI sobre todo muy notables cuando hagamos TX conectando el SDR por WIFI (HL2 o PlutoSDR ethernet). Para solucionar esto, hay que flashear los bin del fichero adjunto usando la misma web que figura en la página de flasheo de firmware (https://espressif.github.io/esptool-js/), pero según las siguientes direcciones:
 
