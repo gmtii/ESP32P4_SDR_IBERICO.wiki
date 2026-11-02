@@ -1,4 +1,3 @@
-# Copia de seguridad de la configuración
 
 Las memorias, la configuración y el resto de ajustes del receptor se guardan en la flash interna de la placa, en la partición **NVS**. Esta guía explica cómo copiarla a un ordenador y cómo devolverla a la placa, por ejemplo antes de una instalación completa del firmware.
 
@@ -13,7 +12,7 @@ Se guarda en la partición NVS:
 
 **No** está en la NVS lo que hay en la microSD: los logs (`LOG/`) y los mapas. Para guardarlos, copia la tarjeta en un ordenador.
 
-> **Importante:** la instalación **completa** del flasheador web (`full.bin`) **borra la NVS**, y con ella todas las memorias y ajustes. La **actualización** (`app.bin`) no los toca. Haz una copia antes de una instalación completa.
+> **Importante:** la instalación **completa** del flasheador web (`esp32p4_sdr_full.bin`) **borra la NVS**, y con ella todas las memorias y ajustes. La **actualización** (`esp32p4_sdr_app.bin`) no los toca. Haz una copia antes de una instalación completa.
 
 ## 1. Instalar esptool
 
