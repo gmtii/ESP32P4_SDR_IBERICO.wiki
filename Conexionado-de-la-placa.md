@@ -1,4 +1,4 @@
-Los conectores son tamaño MX 1.25. 
+Los conectores son tamaño MX 1.25 (excepto los del grupo 18). 
 
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/8935112b-ca0e-4a9d-9d97-cd258ad32efa" />
 
