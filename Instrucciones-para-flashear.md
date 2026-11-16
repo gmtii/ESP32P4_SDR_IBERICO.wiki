@@ -8,6 +8,7 @@ Se usa el flasheador web oficial de Espressif (esptool-js). No hace falta instal
 |---|---|
 | `jc1060v1` | Guition JC1060P470CIWY 7" 1024x600, panel original (V1) |
 | `jc1060v2` | Guition JC1060P470CIWY 7" 1024x600, panel nuevo 2026 (V2) |
+| `jc1060v3` | Guition JC1060P470CIWY 7" 1024x600, panel de la v2 con el nuevo P4X (V3) |
 | `jc4880` | Guition JC4880P443C 4,3" 800x480 |
 | `m5tab5` | M5Stack Tab5 (vertical, 720x1280) |
 
