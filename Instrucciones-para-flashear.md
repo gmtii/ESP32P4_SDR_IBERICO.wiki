@@ -61,3 +61,6 @@ Dentro de cada carpeta hay dos ficheros:
 | El navegador no ve el puerto | Prueba otro cable (algunos solo cargan) u otro puerto USB |
 | Se reinicia en bucle después de grabar `app.bin` | Tu placa tiene particiones de otra versión: haz una **instalación nueva** con `full.bin` |
 | La pantalla sale mal o desplazada | Has grabado el firmware de otra placa (por ejemplo V1 en vez de V2) |
+| Pantalla en negro | Has grabado grabado el firmware de otra placa (por ejemplo V3 en vez de V2) |
+
+
