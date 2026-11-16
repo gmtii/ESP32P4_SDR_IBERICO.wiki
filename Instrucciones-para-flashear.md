@@ -2,6 +2,8 @@
 
 Se usa el flasheador web oficial de Espressif (esptool-js). No hace falta instalar nada: basta **Chrome o Edge en un ordenador** y un **cable USB de datos**.
 
+NOTA: El ESP32P4 es inmortal. No hay forma de 'brickearlo'.
+
 ## Ficheros
 
 | Carpeta | Placa |
@@ -63,4 +65,4 @@ Dentro de cada carpeta hay dos ficheros:
 | La pantalla sale mal o desplazada | Has grabado el firmware de otra placa (por ejemplo V1 en vez de V2) |
 | Pantalla en negro | Has grabado grabado el firmware de otra placa (por ejemplo V3 en vez de V2) |
 
-
+Si aún así no te arranca, obtén log según esto y lo reportas en el grupo: https://github.com/gmtii/ESP32P4_SDR_IBERICO/wiki/C%C3%B3mo-reportar-fallos-de-funcionamiento
