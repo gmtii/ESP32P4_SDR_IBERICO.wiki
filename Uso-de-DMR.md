@@ -1,10 +1,16 @@
-Manual de uso de DMR en MUYAYO Actualizado a 17 de noviembre de 2026 • Configuración de TX, calibración de Uplink Timing y prueba Parrot
-REQUISITO PREVIO: Si no tienes DMR ID, ve al final del documento (Nota 1). Si ya dispones de él, prosigue con los pasos. Nota de versión: El offset de split de repetidor y/u otras configuraciones pueden cambiar en versiones posteriores.
-1. Activar TX
+|  |
+| --- |
+| **GUÍA DE OPERACIÓN Y PUESTA EN MARCHA**  **Manual de uso de DMR en MUYAYO**  Actualizado a 17 de noviembre de 2026 • Configuración de TX, calibración de Uplink Timing y prueba Parrot |
 
-Ruta de menú: MENÚ SETTINGS > TX
+|  |
+| --- |
+| **REQUISITO PREVIO:** Si no tienes DMR ID, ve al final del documento (Nota 1). Si ya dispones de él, prosigue con los pasos.  **Nota de versión:** El offset de split de repetidor y/u otras configuraciones pueden cambiar en versiones posteriores. |
 
-▸ Activar TX (situar TX ENABLE en ON).
+**1. Activar TX**
+
+**Ruta de menú: MENÚ SETTINGS > TX**
+
+**▸ Activar TX** (situar TX ENABLE en ON).
 <img width="1024" height="600" alt="image" src="https://github.com/user-attachments/assets/17442296-3b76-4f57-a7d7-cbd542b3deb3" />
 
 
