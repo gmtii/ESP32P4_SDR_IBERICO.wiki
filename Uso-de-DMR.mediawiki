@@ -147,103 +147,106 @@ Los Talkgroups (TG) de España en la red BrandMeister comienzan por el prefijo 2
 
 Cada provincia y ciudad autónoma cuenta con su propio grupo en el Slot 2, formado por el prefijo 214 seguido de los dos primeros dígitos de su código postal (del 01 al 52):
 
-TG	NOMBRE	SLOT RECOMENDADO
-213	Principado de Andorra	1
-214	Nacional EA	1
-2140	Open Bridge	2
-2141	Regional EA1	2
-2142	Regional EA2	2
-2143	Regional EA3	2
-2144	Regional EA4	2
-2145	Regional EA5	2
-2146	Regional EA6	2
-2147	Regional EA7	2
-2148	Regional EA8	2
-2149	Regional EA9	2
-21401	Provincial Araba	2
-21402	Provincial Albacete	2
-21403	Provincial Alicante	2
-21404	Provincial Almería	2
-21405	Provincial Ávila	2
-21406	Provincial Badajoz	2
-21407	Provincial Illes Balears	2
-21408	Provincial Barcelona	2
-21409	Provincial Burgos	2
-21410	Provincial Cáceres	2
-21411	Provincial Cádiz	2
-21412	Provincial Castellón	2
-21413	Provincial Ciudad Real	2
-21414	Provincial Córdoba	2
-21415	Provincial Coruña	2
-21416	Provincial Cuenca	2
-21417	Provincial Girona	2
-21418	Provincial Granada	2
-21419	Provincial Guadalajara	2
-21420	Provincial Gipuzkoa	2
-21421	Provincial Huelva	2
-21422	Provincial Huesca	2
-21423	Provincial Jaén	2
-21424	Provincial León	2
-21425	Provincial Lleida	2
-21426	Provincial La Rioja	2
-21427	Provincial Lugo	2
-21428	Provincial Madrid	2
-21429	Provincial Málaga	2
-21430	Provincial Murcia	2
-21431	Provincial Navarra	2
-21432	Provincial Ourense	2
-21433	Provincial Asturias	2
-21434	Provincial Palencia	2
-21435	Provincial Las Palmas de G.C.	2
-21436	Provincial Pontevedra	2
-21437	Provincial Salamanca	2
-21438	Provincial S.C. de Tenerife	2
-21439	Provincial Cantabria	2
-21440	Provincial Segovia	2
-21441	Provincial Sevilla	2
-21442	Provincial Soria	2
-21443	Provincial Tarragona	2
-21444	Provincial Teruel	2
-21445	Provincial Toledo	2
-21446	Provincial Valencia	2
-21447	Provincial Valladolid	2
-21448	Provincial Bizkaia	2
-21449	Provincial Zamora	2
-21450	Provincial Zaragoza	2
-21451	Provincial Ceuta	2
-21452	Provincial Melilla	2
-21460	BM-CAT	2
-21461	Multimodo	2
-21462	Técnico	2
-21463	TG de uso libre	2
-21464	TG de uso libre	2
-21465	TG de uso libre	2
-21466	TG de uso libre	2
-21467	TG de uso libre	2
-21468	Multimodo	2
-21469	Los Jóvenes	2
-21470	TG de uso libre	2
-21471	TG de uso libre	2
-21477	Montaña	2
-21482	Tetra Gateway	2
-214001	Andalucía	2
-214002	Aragón	2
-214003	Principado de Asturias	2
-214004	Illes Balears	2
-214005	Islas Canarias	2
-214006	Cantabria	2
-214007	Castilla y León	2
-214008	Castilla – La Mancha	2
-214009	Catalunya	2
-214010	Comunitat Valenciana	2
-214011	Extremadura	2
-214012	Galicia	2
-214013	Comunidad de Madrid	2
-214014	Región de Murcia	2
-214015	Comunidad Foral de Navarra	2
-214016	Euskadi	2
-214017	La Rioja	2
-214018	Ciudad Autónoma de Ceuta	2
-214019	Ciudad Autónoma de Melilla	2
-214112	Emergencias	2
-*Otros grupos como el 8 Cluster, 9 Local, 9990 Parrot son de uso Global también incluido en EA. El 214999 está atribuido solo para APRS. El TG 4000 no es un grupo de voz, se utiliza como comando para desconexión a grupo.
+
+| **TG** | **NOMBRE** | **SLOT RECOMENDADO** |
+| --- | --- | --- |
+| **213** | Principado de Andorra | 1 |
+| **214** | Nacional EA | 1 |
+| **2140** | Open Bridge | 2 |
+| **2141** | Regional EA1 | 2 |
+| **2142** | Regional EA2 | 2 |
+| **2143** | Regional EA3 | 2 |
+| **2144** | Regional EA4 | 2 |
+| **2145** | Regional EA5 | 2 |
+| **2146** | Regional EA6 | 2 |
+| **2147** | Regional EA7 | 2 |
+| **2148** | Regional EA8 | 2 |
+| **2149** | Regional EA9 | 2 |
+| **21401** | Provincial Araba | 2 |
+| **21402** | Provincial Albacete | 2 |
+| **21403** | Provincial Alicante | 2 |
+| **21404** | Provincial Almería | 2 |
+| **21405** | Provincial Ávila | 2 |
+| **21406** | Provincial Badajoz | 2 |
+| **21407** | Provincial Illes Balears | 2 |
+| **21408** | Provincial Barcelona | 2 |
+| **21409** | Provincial Burgos | 2 |
+| **21410** | Provincial Cáceres | 2 |
+| **21411** | Provincial Cádiz | 2 |
+| **21412** | Provincial Castellón | 2 |
+| **21413** | Provincial Ciudad Real | 2 |
+| **21414** | Provincial Córdoba | 2 |
+| **21415** | Provincial Coruña | 2 |
+| **21416** | Provincial Cuenca | 2 |
+| **21417** | Provincial Girona | 2 |
+| **21418** | Provincial Granada | 2 |
+| **21419** | Provincial Guadalajara | 2 |
+| **21420** | Provincial Gipuzkoa | 2 |
+| **21421** | Provincial Huelva | 2 |
+| **21422** | Provincial Huesca | 2 |
+| **21423** | Provincial Jaén | 2 |
+| **21424** | Provincial León | 2 |
+| **21425** | Provincial Lleida | 2 |
+| **21426** | Provincial La Rioja | 2 |
+| **21427** | Provincial Lugo | 2 |
+| **21428** | Provincial Madrid | 2 |
+| **21429** | Provincial Málaga | 2 |
+| **21430** | Provincial Murcia | 2 |
+| **21431** | Provincial Navarra | 2 |
+| **21432** | Provincial Ourense | 2 |
+| **21433** | Provincial Asturias | 2 |
+| **21434** | Provincial Palencia | 2 |
+| **21435** | Provincial Las Palmas de G.C. | 2 |
+| **21436** | Provincial Pontevedra | 2 |
+| **21437** | Provincial Salamanca | 2 |
+| **21438** | Provincial S.C. de Tenerife | 2 |
+| **21439** | Provincial Cantabria | 2 |
+| **21440** | Provincial Segovia | 2 |
+| **21441** | Provincial Sevilla | 2 |
+| **21442** | Provincial Soria | 2 |
+| **21443** | Provincial Tarragona | 2 |
+| **21444** | Provincial Teruel | 2 |
+| **21445** | Provincial Toledo | 2 |
+| **21446** | Provincial Valencia | 2 |
+| **21447** | Provincial Valladolid | 2 |
+| **21448** | Provincial Bizkaia | 2 |
+| **21449** | Provincial Zamora | 2 |
+| **21450** | Provincial Zaragoza | 2 |
+| **21451** | Provincial Ceuta | 2 |
+| **21452** | Provincial Melilla | 2 |
+| **21460** | BM-CAT | 2 |
+| **21461** | Multimodo | 2 |
+| **21462** | Técnico | 2 |
+| **21463** | TG de uso libre | 2 |
+| **21464** | TG de uso libre | 2 |
+| **21465** | TG de uso libre | 2 |
+| **21466** | TG de uso libre | 2 |
+| **21467** | TG de uso libre | 2 |
+| **21468** | Multimodo | 2 |
+| **21469** | Los Jóvenes | 2 |
+| **21470** | TG de uso libre | 2 |
+| **21471** | TG de uso libre | 2 |
+| **21477** | Montaña | 2 |
+| **21482** | Tetra Gateway | 2 |
+| **214001** | Andalucía | 2 |
+| **214002** | Aragón | 2 |
+| **214003** | Principado de Asturias | 2 |
+| **214004** | Illes Balears | 2 |
+| **214005** | Islas Canarias | 2 |
+| **214006** | Cantabria | 2 |
+| **214007** | Castilla y León | 2 |
+| **214008** | Castilla – La Mancha | 2 |
+| **214009** | Catalunya | 2 |
+| **214010** | Comunitat Valenciana | 2 |
+| **214011** | Extremadura | 2 |
+| **214012** | Galicia | 2 |
+| **214013** | Comunidad de Madrid | 2 |
+| **214014** | Región de Murcia | 2 |
+| **214015** | Comunidad Foral de Navarra | 2 |
+| **214016** | Euskadi | 2 |
+| **214017** | La Rioja | 2 |
+| **214018** | Ciudad Autónoma de Ceuta | 2 |
+| **214019** | Ciudad Autónoma de Melilla | 2 |
+| **214112** | Emergencias | 2 |
+
+*\*Otros grupos como el 8 Cluster, 9 Local, 9990 Parrot son de uso Global también incluido en EA. El 214999 está atribuido solo para APRS. El TG 4000 no es un grupo de voz, se utiliza como comando para desconexión a grupo.*
