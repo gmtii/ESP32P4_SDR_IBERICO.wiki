@@ -5,12 +5,15 @@ REQUISITO PREVIO: Si no tienes DMR ID, ve al final del documento (Nota 1). Si ya
 Ruta de menú: MENÚ SETTINGS > TX
 
 ▸ Activar TX (situar TX ENABLE en ON).
+<img width="1024" height="600" alt="image" src="https://github.com/user-attachments/assets/17442296-3b76-4f57-a7d7-cbd542b3deb3" />
+
 
 Figura 1. Activación de TX ENABLE en el menú SETTINGS > TX.
 
 ▸ Ajustar Potencia TX según necesidades mediante el deslizador TX POWER.
 
-]
+<img width="1024" height="600" alt="image" src="https://github.com/user-attachments/assets/22261614-8c79-4321-9bac-1fa2ff159c98" />
+
 
 Figura 2. Ajuste del nivel de potencia de transmisión (TX POWER).
 
@@ -20,25 +23,29 @@ Ruta de menú: MENÚ SETTINGS > DMR
 
 ▸ Activar DMR pulsando sobre el botón superior DMR.
 
+<img width="1024" height="600" alt="image" src="https://github.com/user-attachments/assets/b8fb45d7-e7be-41a8-9dd2-74a0f814715e" />
+
+
 Figura 3. Activación del modo DMR y aviso de Uplink Timing sin calibrar.
 
 Lo primero que notamos es que hace falta calibrar el Timing del Uplink (Nota 2). Para ello será preciso realizar una transmisión simplex DMR:
 
 ▸ Configurar llamada simplex: Introducir DMR ID (MY ID), definir un ID de destino (TO ID), y marcar SIMPLEX y PRIVATE.
 
-]
+
 
 Figura 4. Parámetros configurados para transmisión simplex privada de calibración.
 
 ▸ Realizar transmisión de prueba: Pasar a la pantalla principal y apretar PTT un momento.
 
-]
+<img width="1024" height="600" alt="image" src="https://github.com/user-attachments/assets/3d4db9f3-5930-4af6-a50b-08fa8368e6af" />
 
 Figura 5. Pantalla principal en modo DMR simplex durante la pulsación de PTT.
 
 ▸ Verificar calibración: Al regresar a MENÚ SETTINGS > DMR veremos que ya hay un valor medido de Uplink Timing.
 
-]
+<img width="1024" height="600" alt="image" src="https://github.com/user-attachments/assets/fb0e1de7-72c0-4c29-85b7-b794f7f98d9a" />
+
 
 Figura 6. Confirmación del valor calibrado de Uplink Timing.
 
@@ -50,13 +57,13 @@ El servicio PARROT actúa como un loro repetidor (eco) que devuelve tu propia tr
 
 ▸ Seleccionar destino PARROT: Introducir el TG 9990 (Nota 3) (o TG 208997, TG 234997).
 
-]
+<img width="1024" height="600" alt="image" src="https://github.com/user-attachments/assets/3a3bf63f-8f61-451f-9e0c-d0c280933fd8" />
 
 Figura 7. Configuración de llamada al servicio Parrot (9990) en modo Repeater y TS2.
 
 ▸ Transmitir y esperar el eco: Pulsar en el TG lo fija (fixed). Si no funciona, revisar los pasos anteriores.
 
-]
+<img width="1024" height="600" alt="image" src="https://github.com/user-attachments/assets/c227248f-2915-4dab-998c-4d69a1c97085" />
 
 Figura 8. Pantalla principal operando en repetidor con recepción de respuesta del Parrot.
 
