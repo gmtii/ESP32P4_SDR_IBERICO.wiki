@@ -1,3 +1,5 @@
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/6093660f-7963-4400-a68b-3a40dd435719" />
+
 Componentes:
 
 <img width="650" height="650" alt="image" src="https://github.com/user-attachments/assets/217be807-6b0f-453f-91c2-71f815d6276b" />
