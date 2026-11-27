@@ -82,18 +82,6 @@ módulos de radio (LoRaWAN, NB-IoT...). Los nombres son los del esquema de M5Sta
   TCXO; cada módulo tiene su error (uno medido: −37 ppm). Se corrige con el
   ajuste de ppm del menú.
 
-## Firmware
-
-| Placa | Ya activado en |
-|---|---|
-| JC1060 v2 | `sdkconfig.jc1060v2` |
-| M5Stack Tab5 | `sdkconfig.m5tab5` |
-| JC1060 v1 | no: añadir `CONFIG_SDR_LR2021=y` (y `# CONFIG_SPI_MASTER_ISR_IN_IRAM is not set`) a `sdkconfig.jc1060v1` |
-
-Las opciones están en *menuconfig → SDR: I/Q source → Semtech LR2021*. Los
-pines de las tablas de arriba son los valores por defecto de cada placa, y se
-pueden cambiar ahí.
-
 **Comprobación al arrancar** (log serie, etiqueta `lr2021`):
 
 ```
