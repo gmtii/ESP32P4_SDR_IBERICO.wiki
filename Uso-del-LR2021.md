@@ -7,6 +7,13 @@ fuente **"LR2021 (SPI)"** en *MENU → SYSTEM → I/Q SOURCE*.
 El método (captura de I/Q en bruto con el comando sin documentar `0x0290`) es
 de [SAMS0N1TE/lr2021-sdr](https://github.com/SAMS0N1TE/lr2021-sdr) (MIT).
 
+> **En la JC1060 hace falta un firmware específico, compilado con soporte
+> para el LR2021.** Sus ficheros llevan `_lr2021` en el nombre, por ejemplo
+> `jc1060v2_p4v1_lr2021_20261130_575542f_app.bin`. El firmware normal no
+> trae esta fuente y usa esos pines del JP1 para otras cosas. En la M5Stack
+> Tab5 no hace falta: su firmware normal ya incluye el LR2021. Más detalles
+> en [Firmware](#firmware).
+
 ## El módulo Core2021
 
 Vista de la serigrafía (cara de los pads):
@@ -44,9 +51,10 @@ El JP1 ("Expand IO") es la tira de 2×13 pines de la placa.
 | BUSY | GPIO5 | **15** |
 | RESET | GPIO2 | **9** |
 
-> **El RESET ocupa el GPIO2, que era el segundo conmutador de antena (ANT2).**
-> Con el LR2021 activado, el chip ANT de la pantalla principal se queda con un
-> solo conmutador (GPIO1). El PTT externo (GPIO3) no cambia.
+> **El RESET ocupa el GPIO2, que en el firmware normal es el segundo
+> conmutador de antena (ANT2).** Con el firmware `_lr2021`, el chip ANT de la
+> pantalla principal se queda con un solo conmutador (GPIO1). El PTT externo
+> (GPIO3) no cambia.
 
 ## M5Stack Tab5: pads "Stamp"
 
@@ -81,6 +89,30 @@ módulos de radio (LoRaWAN, NB-IoT...). Los nombres son los del esquema de M5Sta
 - **Calibración de frecuencia.** Los Core2021 llevan cristal de 32 MHz, no
   TCXO; cada módulo tiene su error (uno medido: −37 ppm). Se corrige con el
   ajuste de ppm del menú.
+
+## Firmware
+
+Para que aparezca la fuente "LR2021 (SPI)", el firmware tiene que estar
+compilado con soporte para el chip:
+
+| Placa | Firmware |
+|---|---|
+| JC1060 v1 / v2 | **específico**: los ficheros con `_lr2021` en el nombre |
+| M5Stack Tab5 | el normal: ya lo incluye |
+
+En la JC1060, el firmware **sin** `_lr2021` no trae el LR2021. En él, los pines
+del JP1 tienen el reparto de siempre, con los dos conmutadores de antena (GPIO1
+y GPIO2).
+
+- **Actualizaciones OTA.** La radio solo acepta firmware de su misma
+  variante. Una radio con firmware `_lr2021` rechaza el normal, y al revés
+  (*Wrong board*). Para pasar de una variante a otra hay que grabar por cable
+  el `full.bin` de la nueva. Ver [GUIA_MICROSD_WEB_OTA.md](GUIA_MICROSD_WEB_OTA.md).
+- **Para compilarlo**: `./build_all.sh --lr2021` (JC1060 v1 y v2). Añade
+  `sdkconfig.lr2021` y compila en carpetas `build_<placa>_lr2021`. Las
+  opciones están en *menuconfig → SDR: I/Q source → Semtech LR2021*. Los
+  pines de las tablas de arriba son los valores por defecto de cada placa, y
+  se pueden cambiar ahí.
 
 **Comprobación al arrancar** (log serie, etiqueta `lr2021`):
 
